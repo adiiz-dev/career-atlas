@@ -1,0 +1,107 @@
+{
+  "description": "Synthetic precision at five. Skills-only queries, two years, blank title, no saved jobs. Relevance means the same generated title.",
+  "average": {
+    "hybrid": 0.9833333333333334,
+    "tfidf": 0.9833333333333334,
+    "profile": 0.9833333333333334,
+    "random": 0.08333333333333333
+  },
+  "queries": [
+    {
+      "role": "Data Analyst",
+      "query": "SQL Excel Tableau Python",
+      "hybrid": 0.8,
+      "tfidf": 0.8,
+      "profile": 0.8,
+      "top": "Data Analyst"
+    },
+    {
+      "role": "Software Engineer",
+      "query": "Java React TypeScript Git",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Software Engineer"
+    },
+    {
+      "role": "HR Executive",
+      "query": "Recruitment Onboarding Excel Payroll",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "HR Executive"
+    },
+    {
+      "role": "Sales Executive",
+      "query": "Sales Lead generation Salesforce CRM",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Sales Executive"
+    },
+    {
+      "role": "Finance Associate",
+      "query": "Tally GST Financial reporting Accounting",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Finance Associate"
+    },
+    {
+      "role": "UX Designer",
+      "query": "Figma UX design User research Prototyping",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "UX Designer"
+    },
+    {
+      "role": "Marketing Specialist",
+      "query": "SEO Content writing Copywriting Social media",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Marketing Specialist"
+    },
+    {
+      "role": "Operations Coordinator",
+      "query": "Procurement Supply chain Vendor management Inventory management",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Operations Coordinator"
+    },
+    {
+      "role": "Support Associate",
+      "query": "Customer support ServiceNow ITIL Incident management",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Support Associate"
+    },
+    {
+      "role": "Civil Engineer",
+      "query": "AutoCAD Revit Project management Quality assurance",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Civil Engineer"
+    },
+    {
+      "role": "Data Engineer",
+      "query": "SQL Airflow dbt Python",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Data Engineer"
+    },
+    {
+      "role": "Teacher",
+      "query": "Lesson planning Classroom management Curriculum design Assessment",
+      "hybrid": 1,
+      "tfidf": 1,
+      "profile": 1,
+      "top": "Teacher"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "name":"career-atlas",
+ "version":"1.0.0",
+ "private":true,
+ "type":"module",
+ "engines":{"node":">=24.0.0"},
+ "scripts":{"start":"node start.mjs","offline":"node start.mjs --offline","build":"node local/build.mjs","test":"node --import tsx --test tests/*.mjs && node --test local/verify.mjs"},
+ "dependencies":{"react":"19.2.6","react-dom":"19.2.6","drizzle-orm":"0.45.2","fflate":"0.8.2","lucide-react":"1.31.0","pdfjs-dist":"5.4.624","zod":"3.25.76"},
+ "devDependencies":{"esbuild":"0.28.0","tsx":"4.22.1","typescript":"5.9.3"}
+}

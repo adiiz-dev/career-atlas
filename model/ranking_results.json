@@ -1,0 +1,439 @@
+{
+  "kind": "Fictional ranking exercise",
+  "jobs": 22,
+  "scenarios": 10,
+  "summary": {
+    "Skill overlap": {
+      "precision3": 0.8667,
+      "recall5": 0.8167,
+      "ndcg5": 0.9239
+    },
+    "Career Atlas": {
+      "precision3": 0.9333,
+      "recall5": 0.8467,
+      "ndcg5": 0.9398
+    }
+  },
+  "results": [
+    {
+      "goals": "Reporting analyst",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "DAX"
+      ],
+      "years": 2,
+      "method": "Skill overlap",
+      "precision3": 0.6666666666666666,
+      "recall5": 0.5,
+      "ndcg5": 0.8401851084845681,
+      "top3": [
+        "BI Analyst",
+        "Data Analyst",
+        "Application Support Analyst"
+      ]
+    },
+    {
+      "goals": "Reporting analyst",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "DAX"
+      ],
+      "years": 2,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 0.75,
+      "ndcg5": 0.9260446319296772,
+      "top3": [
+        "BI Analyst",
+        "Data Analyst",
+        "Product Analyst"
+      ]
+    },
+    {
+      "goals": "ETL developer",
+      "skills": [
+        "SQL",
+        "Python",
+        "AWS",
+        "Spark",
+        "Airflow",
+        "Git"
+      ],
+      "years": 3,
+      "method": "Skill overlap",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 0.9355095261428396,
+      "top3": [
+        "Data Engineer",
+        "Cloud Engineer",
+        "Data Scientist"
+      ]
+    },
+    {
+      "goals": "ETL developer",
+      "skills": [
+        "SQL",
+        "Python",
+        "AWS",
+        "Spark",
+        "Airflow",
+        "Git"
+      ],
+      "years": 3,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 0.8,
+      "ndcg5": 0.8520477762771839,
+      "top3": [
+        "Data Engineer",
+        "Cloud Engineer",
+        "Data Scientist"
+      ]
+    },
+    {
+      "goals": "ML engineer",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Docker",
+        "FastAPI",
+        "PyTorch",
+        "scikit-learn",
+        "MLflow"
+      ],
+      "years": 3,
+      "method": "Skill overlap",
+      "precision3": 0.6666666666666666,
+      "recall5": 0.75,
+      "ndcg5": 0.9066151038296889,
+      "top3": [
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "Cloud Engineer"
+      ]
+    },
+    {
+      "goals": "ML engineer",
+      "skills": [
+        "Python",
+        "Statistics",
+        "Docker",
+        "FastAPI",
+        "PyTorch",
+        "scikit-learn",
+        "MLflow"
+      ],
+      "years": 3,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 0.75,
+      "ndcg5": 0.9260446319296772,
+      "top3": [
+        "Machine Learning Engineer",
+        "Data Scientist",
+        "AI Engineer"
+      ]
+    },
+    {
+      "goals": "API developer",
+      "skills": [
+        "SQL",
+        "REST APIs",
+        "Git",
+        "Java",
+        "Spring Boot",
+        "Redis"
+      ],
+      "years": 2,
+      "method": "Skill overlap",
+      "precision3": 0.6666666666666666,
+      "recall5": 0.5,
+      "ndcg5": 0.7959761332981399,
+      "top3": [
+        "Backend Engineer",
+        "Android Engineer",
+        "Analytics Engineer"
+      ]
+    },
+    {
+      "goals": "API developer",
+      "skills": [
+        "SQL",
+        "REST APIs",
+        "Git",
+        "Java",
+        "Spring Boot",
+        "Redis"
+      ],
+      "years": 2,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 0.75,
+      "ndcg5": 0.9055866445611575,
+      "top3": [
+        "Backend Engineer",
+        "Android Engineer",
+        "Python Developer"
+      ]
+    },
+    {
+      "goals": "Mobile developer",
+      "skills": [
+        "REST APIs",
+        "JavaScript",
+        "Git",
+        "Java",
+        "Kotlin",
+        "Android"
+      ],
+      "years": 2,
+      "method": "Skill overlap",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 1,
+      "top3": [
+        "Android Engineer",
+        "Backend Engineer",
+        "Frontend Engineer"
+      ]
+    },
+    {
+      "goals": "Mobile developer",
+      "skills": [
+        "REST APIs",
+        "JavaScript",
+        "Git",
+        "Java",
+        "Kotlin",
+        "Android"
+      ],
+      "years": 2,
+      "method": "Career Atlas",
+      "precision3": 0.6666666666666666,
+      "recall5": 1,
+      "ndcg5": 0.9832184408687481,
+      "top3": [
+        "Android Engineer",
+        "Frontend Engineer",
+        "Python Developer"
+      ]
+    },
+    {
+      "goals": "DevOps engineer",
+      "skills": [
+        "AWS",
+        "Grafana",
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Prometheus"
+      ],
+      "years": 4,
+      "method": "Skill overlap",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 0.9924746272747981,
+      "top3": [
+        "Site Reliability Engineer",
+        "Cloud Engineer",
+        "Application Support Analyst"
+      ]
+    },
+    {
+      "goals": "DevOps engineer",
+      "skills": [
+        "AWS",
+        "Grafana",
+        "Kubernetes",
+        "Linux",
+        "Terraform",
+        "Prometheus"
+      ],
+      "years": 4,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 0.9924746272747981,
+      "top3": [
+        "Site Reliability Engineer",
+        "Cloud Engineer",
+        "Application Support Analyst"
+      ]
+    },
+    {
+      "goals": "Test engineer",
+      "skills": [
+        "CI/CD",
+        "Java",
+        "Jira",
+        "Selenium",
+        "Manual testing",
+        "Postman",
+        "TestNG"
+      ],
+      "years": 2,
+      "method": "Skill overlap",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 1,
+      "top3": [
+        "SDET",
+        "QA Engineer",
+        "Backend Engineer"
+      ]
+    },
+    {
+      "goals": "Test engineer",
+      "skills": [
+        "CI/CD",
+        "Java",
+        "Jira",
+        "Selenium",
+        "Manual testing",
+        "Postman",
+        "TestNG"
+      ],
+      "years": 2,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 1,
+      "top3": [
+        "SDET",
+        "QA Engineer",
+        "Backend Engineer"
+      ]
+    },
+    {
+      "goals": "Security analyst",
+      "skills": [
+        "AWS",
+        "Linux",
+        "Splunk",
+        "SIEM",
+        "IAM",
+        "Incident response"
+      ],
+      "years": 3,
+      "method": "Skill overlap",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 0.9550337350142764,
+      "top3": [
+        "SOC Analyst",
+        "Cloud Engineer",
+        "Security Engineer"
+      ]
+    },
+    {
+      "goals": "Security analyst",
+      "skills": [
+        "AWS",
+        "Linux",
+        "Splunk",
+        "SIEM",
+        "IAM",
+        "Incident response"
+      ],
+      "years": 3,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 1,
+      "ndcg5": 1,
+      "top3": [
+        "SOC Analyst",
+        "Security Engineer",
+        "Cloud Engineer"
+      ]
+    },
+    {
+      "goals": "IT service desk",
+      "skills": [
+        "SQL",
+        "ServiceNow",
+        "ITIL",
+        "DNS",
+        "Active Directory",
+        "Windows Server"
+      ],
+      "years": 1,
+      "method": "Skill overlap",
+      "precision3": 0.6666666666666666,
+      "recall5": 0.6666666666666666,
+      "ndcg5": 0.9072836011519267,
+      "top3": [
+        "IT Support Engineer",
+        "Application Support Analyst",
+        "Backend Engineer"
+      ]
+    },
+    {
+      "goals": "IT service desk",
+      "skills": [
+        "SQL",
+        "ServiceNow",
+        "ITIL",
+        "DNS",
+        "Active Directory",
+        "Windows Server"
+      ],
+      "years": 1,
+      "method": "Career Atlas",
+      "precision3": 0.6666666666666666,
+      "recall5": 0.6666666666666666,
+      "ndcg5": 0.9072836011519267,
+      "top3": [
+        "IT Support Engineer",
+        "Application Support Analyst",
+        "Backend Engineer"
+      ]
+    },
+    {
+      "goals": "HCM consultant",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Oracle HCM",
+        "OTBI",
+        "HDL"
+      ],
+      "years": 2,
+      "method": "Skill overlap",
+      "precision3": 1,
+      "recall5": 0.75,
+      "ndcg5": 0.9055866445611575,
+      "top3": [
+        "Oracle Fusion Cloud HCM Analyst",
+        "BI Analyst",
+        "Data Analyst"
+      ]
+    },
+    {
+      "goals": "HCM consultant",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Oracle HCM",
+        "OTBI",
+        "HDL"
+      ],
+      "years": 2,
+      "method": "Career Atlas",
+      "precision3": 1,
+      "recall5": 0.75,
+      "ndcg5": 0.9055866445611575,
+      "top3": [
+        "Oracle Fusion Cloud HCM Analyst",
+        "Data Analyst",
+        "BI Analyst"
+      ]
+    }
+  ]
+}

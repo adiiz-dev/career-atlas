@@ -1,0 +1,263 @@
+title,board,fold,actual,predicted,margin,baseline
+Data Analyst,fampay,5,analytics,analytics,1.62975,analytics
+Data Analyst_Power Utilities,capco,4,analytics,analytics,1.91228,analytics
+Business Intelligence & Project Lead,xometry,2,analytics,enterprise,0.56902,analytics
+CDP - Data Analyst,tekion,4,analytics,analytics,1.61308,analytics
+Senior Data Analyst,allica-bank,5,analytics,analytics,1.0525,analytics
+Senior Analyst/Associate - Data Analyst,futurestandard,3,analytics,analytics,1.11364,analytics
+AI Data Analyst,gleanwork,4,analytics,analytics,0.4267,analytics
+Sr. Revenue Operations BI Analyst,cyara,5,analytics,analytics,0.57961,analytics
+"Manager, Revenue Operations Analytics / Revops (Hybrid- Bangalore)",smartsheet,2,analytics,analytics,0.02756,other
+Manager Analytics,sigmoid,3,analytics,other,0.80401,other
+Senior Atlas Data Analyst,gainsight,1,analytics,analytics,1.23171,analytics
+Staff Data Analyst,gitlab,1,analytics,analytics,1.34651,analytics
+Lead Data Analyst,headout,3,analytics,analytics,1.47835,analytics
+"Senior Analyst, Business Intelligence",lgads,2,analytics,enterprise,0.38198,analytics
+Lead Data Analytics – Power BI,psg,1,analytics,analytics,0.37295,other
+Reporting Senior Analyst,ttecdigital,1,analytics,analytics,1.26954,other
+Product Analyst - Pitch,wpp,5,analytics,analytics,1.32793,other
+Product Analyst,precisionaq,1,analytics,analytics,1.31356,other
+Lead Product Analyst,tide,2,analytics,analytics,1.52853,other
+"Technical Product Analyst, 2027 Leadership Development Program, ION Group, India",ion,4,analytics,analytics,0.1548,other
+Power BI developer,weekdayworks,2,analytics,analytics,0.16081,other
+Deputy General Manager - Product Analyst Lead,paytm,5,analytics,analytics,0.22407,other
+"Product Analyst, Digital Banking",forbrightbank,4,analytics,analytics,1.16985,other
+Scheduling and Reporting Analyst,coherehealth,3,analytics,analytics,1.18998,other
+Analytics Engineer,omnidian,5,pipelines,pipelines,0.61647,pipelines
+Analytics Engineer II,6sense,2,pipelines,pipelines,0.92656,pipelines
+Data Engineer (Consultant / Senior Consultant),coeo,3,pipelines,pipelines,0.1139,pipelines
+Data Engineer,karya,2,pipelines,pipelines,1.97093,pipelines
+Senior Data Engineer,qlub,3,pipelines,pipelines,1.61542,pipelines
+AWS Data Engineer - Data Platform,zinnia,3,pipelines,pipelines,1.45162,pipelines
+Senior Software Engineer - Data Engineer,tekion,4,pipelines,pipelines,0.65932,pipelines
+Data Engineer - Azure,wppmedia,5,pipelines,pipelines,1.92997,pipelines
+"Sr. Data Engineer (Position located in Bengaluru, India)",knowbe4,5,pipelines,pipelines,0.19318,pipelines
+Senior Analytics Engineer,g2,1,pipelines,pipelines,0.88251,pipelines
+Data Platform Engineer,verifone,1,pipelines,pipelines,0.12935,other
+"Senior Engineer, Data Platform",zetaglobal,1,pipelines,pipelines,0.16603,other
+Lead Data Engineer - R01553055,brillio-2,4,pipelines,pipelines,0.82885,pipelines
+DIVE Team - Data Engineer,vmlenterprisesolutions,2,pipelines,pipelines,1.31889,pipelines
+Senior Data Developer,woolpert,2,pipelines,enterprise,0.10255,other
+Lead Data Engineer- GCP,egen,4,pipelines,pipelines,0.82885,pipelines
+Data Scientist,valerie-group,4,ai,ai,1.75122,ai
+Full Stack Machine Learning Engineer,cerebras,5,ai,ai,1.15011,ai
+Senior Analyst - AI Engineer (R-19889),dnb,1,ai,analytics,0.61635,ai
+Machine Learning Engineer II - Backend,inmobi,2,ai,ai,0.72367,ai
+AI Engineer,roboyo,2,ai,ai,1.32055,ai
+AI Engineer – AI Agents (Healthcare),100ms,5,ai,ai,1.16158,ai
+Machine Learning Engineer,spector-ai,3,ai,ai,1.70478,ai
+Data Scientist - Data Science + GenAl,uptimeai,2,ai,ai,1.47358,ai
+Agentic AI Engineer – Connectivity,applix-ai,1,ai,ai,0.80548,ai
+Associate Lead Data Scientist - AI Engineer,sigmoid,3,ai,ai,1.24253,ai
+Senior Machine Learning Engineer,protolabs,2,ai,ai,1.51716,ai
+Data Scientist III,meesho,5,ai,ai,1.36632,ai
+Senior AI Engineer,globalhealthcareexchangeinc,1,ai,ai,0.56294,ai
+Machine Learning Engineer III,commerceiq,4,ai,ai,1.6745,ai
+Senior Data Scientist,celonis,1,ai,ai,1.39695,ai
+Senior AI Applied Software Engineer,workatbackbase,4,ai,ai,0.49801,other
+Applied Scientist,coherehealth,3,ai,ai,1.87187,other
+ML Engineer (Full Stack),capco,4,ai,software,0.86925,ai
+"Senior Python Engineer - GenAI (Remote, India)",nearform,4,ai,software,0.03967,other
+Applied Scientist III,inmobi,2,ai,ai,1.91553,other
+AI/ML Engineer,deepintent,3,ai,ai,2.031,ai
+AI Research,vettoai,5,ai,ai,0.86359,other
+Staff Applied Scientist,coherehealth,3,ai,ai,1.65124,other
+"Senior ML Engineer (Remote, Full-Time) [HR231]",smart-working-solutions,5,ai,ai,0.71627,ai
+Staff Applied Scientist - I,glance,4,ai,ai,1.44743,other
+Lead Gen-AI Engineer,equalexperts,1,ai,ai,0.88973,ai
+"Architect Manager, Data & AI (GenAI) — Tax Automations & Innovation",doordashindia,5,ai,testing,0.15711,other
+"Product Engineer, Backend",bolna,3,software,software,1.34485,software
+Software Engineer - Backend Services,truveta,3,software,software,1.23327,software
+"Software Engineer, Backend Core Services (Mid Level)",superapp,2,software,software,1.31227,software
+"Software Engineer, Backend",gleanwork,4,software,software,1.49593,software
+Backend Engineer - API Team,sarvam,2,software,software,1.76027,software
+Software Engineer - 1 (Backend),parspec,1,software,software,1.69865,software
+Backend Engineer,portcast,4,software,software,2.11952,software
+SDE2 - Full Stack,sarvam,2,software,software,0.64724,software
+"Backend Engineer, Banking",oneapp,5,software,software,1.08953,software
+Senior Backend Engineer – L2,shyftlabs,5,software,software,1.54515,software
+Backend Engineer - Payments,smallest,4,software,software,1.45979,software
+"Senior Software Engineer, Backend",doordashindia,5,software,software,1.50872,software
+Backend Engineer (Python / FastAPI),plane,3,software,software,2.11551,software
+Senior Software Engineer II - Backend Development,surveymonkey,5,software,software,1.23642,software
+"Intermediate Backend Engineer, India",gitlab,1,software,software,1.00028,software
+Backend - Senior Engineer,commvault,3,software,software,1.84839,software
+Senior Backend Software Engineer,nightfall-ai,4,software,software,1.39522,software
+Senior Software Engineer -Backend/Full Stack,crunchyroll,3,software,software,2.26422,software
+Software Development Engineer - II | Backend,spotdraft,4,software,software,1.28819,software
+Full Stack Engineer,ethoslife,1,software,software,0.75817,software
+"Python Developer - Bangalore, India",zimperium,3,software,software,0.61314,software
+Full-Stack Engineer III,6sense,2,software,software,0.67925,software
+Lead Full Stack Engineer,zetaglobal,1,software,software,0.74861,software
+Amazon Connect Fullstack Developer,shyftlabs,5,software,software,0.78317,other
+Senior Full Stack Engineer,zinnov,1,software,software,0.64321,software
+Lead Python Developer,icapitalnetwork,1,software,software,0.89166,software
+Lead Python Developer ( GCP),egen,4,software,software,1.17538,software
+Lead Java Developer (Technical Consultant),zafinlabsamericasinc,2,software,enterprise,0.68972,software
+FullStack / Infra Engineer,micoworks,5,software,software,0.3385,other
+"Software Engineer Frontend, India",doxel,5,interfaces,interfaces,0.98642,interfaces
+Frontend Engineer,neuron7,3,interfaces,interfaces,2.15202,interfaces
+Senior Frontend Engineer,neuron7,3,interfaces,interfaces,1.95445,interfaces
+Senior Frontend Engineer (React + Chrome Extension),ttecdigital,1,interfaces,interfaces,1.58812,interfaces
+Staff Frontend Engineer,arcanaanalytics,5,interfaces,interfaces,1.67065,interfaces
+Distinguished Frontend Engineer,workatbackbase,4,interfaces,interfaces,1.674,interfaces
+Senior Frontend Engineer (L5) - Banking,openfx,4,interfaces,interfaces,1.81089,interfaces
+Senior iOS Engineer,epickids,3,interfaces,pipelines,0.07636,interfaces
+09.Frontend Engineer,pay2dc,5,interfaces,interfaces,2.08256,interfaces
+"Frontend Engineer, Mobility City Development",woven-by-toyota,1,interfaces,interfaces,1.19626,interfaces
+Software Engineer - Frontend,a3c41b8b71eff8c4,2,interfaces,interfaces,1.3596,interfaces
+"Staff Mobile Engineer (Engineer, Mobile - 5)",tide,2,interfaces,interfaces,0.4867,interfaces
+Mobile Engineer E2 - (React Native),bitgo,4,interfaces,interfaces,0.76786,interfaces
+Principal UI Engineer,reltio,1,interfaces,interfaces,0.39193,other
+Staff UI Engineer,pingidentity,5,interfaces,interfaces,1.0867,other
+Senior UI Engineer- Bangalore,britive,2,interfaces,interfaces,0.60404,other
+Senior UI Engineer,tradingco,2,interfaces,interfaces,1.30974,other
+Senior Android Engineer,yipitdata,3,interfaces,testing,0.04472,interfaces
+Cloud Engineer,mfsgtechnologiesindia,5,cloud,cloud,0.16523,cloud
+Site Reliability Engineer,ema,4,cloud,cloud,1.59251,cloud
+Platform Infrastructure / Site Reliability Engineer,span,2,cloud,cloud,2.36031,cloud
+Infrastructure Operations Engineer / SRE,tenstorrent,3,cloud,cloud,0.82375,other
+Cloud & Devops Engineer,cerebras,5,cloud,cloud,1.09472,cloud
+Member of Technical Staff - Site Reliability Engineering,purestorage,3,cloud,cloud,1.05187,cloud
+DevOps Engineer,rhythmx-ai,3,cloud,cloud,1.37832,cloud
+Site Reliability Engineer (SRE),gomotive,5,cloud,cloud,2.26925,cloud
+Platform & DevOps Engineer,capco,4,cloud,cloud,1.93541,cloud
+Site Reliability Engineer III,veeamsoftware,3,cloud,cloud,1.36546,cloud
+"Site Reliability Engineer, Cells Infrastructure",gitlab,1,cloud,cloud,1.97958,cloud
+Staff Site Reliability Engineer,servicetitan,4,cloud,cloud,1.39695,cloud
+Senior SRE,techgrovebybanyansoftware,1,cloud,cloud,0.15572,other
+Site Reliability Engineer - Platform Engineering,coderabbit,2,cloud,cloud,1.81918,cloud
+Staff DevOps Engineer,conviva,5,cloud,cloud,1.18094,cloud
+Senior DevOps Engineer,machinify-india,1,cloud,cloud,1.11014,cloud
+Senior Platform Engineer,singlestore,2,cloud,cloud,0.59547,other
+Infrastructure Engineer,anaplan,4,cloud,cloud,0.64508,other
+Platform Engineer,axicorpfinancialservicesptyltd,4,cloud,cloud,0.97038,other
+Platform Engineer - E3,instawork,1,cloud,cloud,1.24938,other
+Principal Cloud Platform Engineer - India,jumpcloud,2,cloud,cloud,0.59457,other
+Platform Engineer IV,hevodata,1,cloud,cloud,1.24938,other
+Senior System Administrator,smartsheet,2,cloud,enterprise,0.0264,other
+Senior Cloud Architect Engineer,wpp,5,cloud,security,0.16234,other
+Founding SDET,plotlineso,1,testing,testing,1.58188,testing
+Software Development Engineer in Test (SDET),emergentlabsinc,2,testing,testing,1.22784,testing
+QA Engineer,metaforms,1,testing,testing,1.46039,testing
+QA - ATP,capco,4,testing,testing,1.22629,testing
+Associate SDET Engineer,coherehealth,3,testing,testing,1.48151,testing
+Software Engineer Test - II,veeamsoftware,3,testing,testing,1.2055,testing
+QA and Triage Specialist - DoorDash Dot,doordashindia,5,testing,other,0.19725,testing
+SDET,composio,3,testing,testing,1.62374,testing
+Software Development Engineer in Test,stockx,2,testing,testing,0.20163,testing
+Staff QA Automation Engineer,zetaglobal,1,testing,testing,1.44281,testing
+Fullstack SDET (Mobile & Backend),aspora,3,testing,software,1.29474,testing
+"QA Engineer, AI Verification Systems",pramaana-labs,4,testing,ai,0.00605,testing
+Staff SDET Engineer,onetrust,4,testing,testing,1.24829,testing
+"SDET, Portworx",purestorage,3,testing,testing,0.81054,testing
+QA Engineer - Proofline,meraki-labs,1,testing,testing,1.16949,testing
+Senior QA / SDET Engineer,ttecdigital,1,testing,testing,2.04872,testing
+Bigdata test Engineer,capco,4,testing,testing,0.69801,testing
+Test Automation Engineer (Offshore),allwyn-corp,1,testing,testing,2.0273,testing
+"Senior Consultant - QA (Automation, EDS)",vmlenterprisesolutions,2,testing,testing,0.53662,testing
+Software Engineer - Test Automation,veeva,4,testing,testing,1.99418,testing
+QA Automation Engineer,valtech,5,testing,testing,1.84036,testing
+"SDET (Noida, India)",level-ai,3,testing,testing,1.12331,testing
+QE Engineer,omnidian,5,testing,interfaces,0.06748,other
+03.QA (Automation) Engineer,pay2dc,5,testing,testing,1.84036,testing
+Software Developer in Test,a3c41b8b71eff8c4,2,testing,testing,0.04105,testing
+Associate Sr. SDET,netspend-careers-page,4,testing,testing,0.82476,testing
+Automation QA Engineer,paypaycard,2,testing,testing,1.89941,testing
+Product Quality Engineer & Test Automation - India,neuralconcept,5,testing,testing,0.26551,testing
+SOC Analyst,energyexemplarllc,5,security,analytics,0.16208,security
+Staff Product Security Engineer,gainsight,1,security,security,1.17503,security
+Senior Security Engineer,josys,4,security,security,2.07343,security
+Mid - Senior SOC Analyst,wrike,3,security,security,0.52618,security
+Security Engineer,skildai-careers,3,security,security,2.60552,security
+SOC II Analyst - AWS/Azure Cloud Security,saviynt,2,security,security,2.11698,security
+Senior Security Engineer - Cloud & AI Platform,ema,4,security,security,0.47688,security
+Staff Security Engineer (Perimeter Security),fanaticscommerce,5,security,security,2.40707,security
+Security Engineer III - Infra Security,meesho,5,security,security,2.31869,security
+Cyber Security Engineer,qlub,3,security,security,1.78786,security
+Staff Security Engineer,quince-careers,3,security,security,2.07245,security
+Senior Staff - Security Engineer,bazaarvoice,2,security,security,1.70822,security
+"Software Development Engineer 3, AI & Application Security",sarvam,2,security,security,0.72334,security
+"Applied AI Architect, Cybersecurity",anthropic,1,security,ai,0.23273,security
+"SDE3, Infrastructure Security Engineer (DevSecOps)",sarvam,2,security,security,0.04351,security
+"Staff Security Engineer, Detection & Response (India)",junipersquare,1,security,security,1.23692,security
+Senior Cloud Security Engineer,skylo,1,security,security,1.67204,security
+Senior Security Operations Centre Specialist,deliveroo,5,security,security,0.74397,security
+"Senior Manager, IT & Security Operations",boomilp,4,security,security,0.60342,security
+Service Desk Analyst,smartsheet,2,support,analytics,0.38428,support
+IT Administrator,truveta,3,support,cloud,0.2273,other
+Technical Support Engineer,gallup,4,support,support,1.96732,support
+Technical Support Engineer I/II,zeta,1,support,support,1.82614,support
+Technical Support Engineer (India),protex%20ai,1,support,support,1.75592,support
+Senior Technical Support Engineer,josys,4,support,support,1.63293,support
+Technical Support Engineer II – Channel Data Management (CDM),vendavo,2,support,support,0.58924,support
+Technical Support Engineer - Contract,certifyos,2,support,support,1.59514,support
+Senior Technical Customer Support Engineer - India,clickhouse,5,support,support,1.41349,other
+Customer Support Engineer - Level 2,celonis,1,support,support,1.84066,other
+"Senior IT Support Engineer, India",airwallex,3,support,support,1.97686,support
+IT Operation Lead,h1,3,support,support,0.00833,other
+Product Support Engineer,mitsogoinc,5,support,support,1.41139,other
+IT Engineer,cyara,5,support,support,0.89768,other
+Support Engineer,kognitos,5,support,support,2.19317,other
+Application Support Engineer,axicorpfinancialservicesptyltd,4,support,support,1.68161,other
+Application Support Engineer (Weekend Coverage),crypto,1,support,support,1.62244,other
+Application Support Engineer II,globalhealthcareexchangeinc,1,support,support,1.74062,other
+Sr. Support Engineer I,zinnia,3,support,support,1.70765,other
+Associate IT Operations Analyst,coherehealth,3,support,analytics,0.49051,other
+ATP - Prod support,capco,4,support,support,1.88345,other
+Application Support Analyst,jobgether,4,support,support,0.88603,other
+IT Helpdesk (L2),grassi-indiacareers,2,support,support,1.29894,other
+"Service Desk Engineer, Technology",point72,2,support,enterprise,0.44821,support
+Salesforce Developer,purestorage,3,enterprise,enterprise,1.76601,enterprise
+Senior Salesforce Developer,yext,1,enterprise,enterprise,1.81348,enterprise
+"Snr. Salesforce Developer (Position located in Bengaluru, India)",knowbe4,5,enterprise,enterprise,1.05939,enterprise
+"Senior Salesforce Developer, Service Cloud",newrelic,3,enterprise,enterprise,1.17128,enterprise
+Senior Salesforce Developer - India,jumpcloud,2,enterprise,enterprise,1.4679,enterprise
+Senior Software Engineer - Oracle Fusion HCM,sphereit,2,enterprise,enterprise,1.26461,enterprise
+SFDC Lead,tegnaindia,2,enterprise,analytics,0.00012,other
+Oracle Fusion Cloud HCM Analyst,picoquantitativetrading,3,enterprise,enterprise,1.33432,enterprise
+"Senior Salesforce Developer, Field Service",omnidian,5,enterprise,enterprise,1.46117,enterprise
+Senior Salesforce Developer & Business Applications Specialist,coatesgroup,4,enterprise,enterprise,0.66832,enterprise
+Oracle Cloud Consultant - HCM Helpdesk -,highstreetit,1,enterprise,enterprise,0.78912,enterprise
+Oracle Fusion Technical Consultant - ERP-,highstreetit,1,enterprise,enterprise,1.50708,enterprise
+Senior Software Engineer - Oracle Fusion and EBS Technical Consultant,sphereit,2,enterprise,enterprise,1.08531,enterprise
+Lead Consultant (Fusion Service VBCS / Redwood Developer),apexit,4,enterprise,enterprise,0.66563,other
+"Workday Integration Developer, People Systems",alphasenseindia,3,enterprise,enterprise,0.76818,enterprise
+Oracle Fusion Technical Consultant - HCM -,highstreetit,1,enterprise,enterprise,1.64279,enterprise
+Workday Data Migration Developer,definian,4,enterprise,enterprise,0.4449,enterprise
+Workday HCM Business Analyst,anaplan,4,enterprise,enterprise,0.09955,enterprise
+Oracle Fusion Technical Lead,sitimecorporation,5,enterprise,enterprise,1.85771,enterprise
+Senior Oracle Fusion Financials & Procurement Consultant (Techno-Functional),scopely,3,enterprise,enterprise,1.3648,enterprise
+Oracle Fusion Technical Architect -,highstreetit,1,enterprise,enterprise,0.84436,enterprise
+Workday FINS Senior Consultant,wpp,5,enterprise,enterprise,1.39812,enterprise
+Product Manager II,meesho,5,other,other,1.6332,other
+"Account Executive / Account Manager, SMB (India)",apolloio,1,other,other,1.84866,other
+Account Executive - Commercial Sales,newrelic,3,other,other,1.58292,other
+Account Executive | US SaaS Sales,kenko,3,other,other,1.51613,other
+Corporate Recruiter,xometry,2,other,other,1.43054,other
+Sr. Product Manager I,smartsheet,2,other,other,1.01318,other
+(Agentic) Product Manager,workatbackbase,4,other,other,0.95762,other
+Product Manager,kraftonindia,2,other,other,1.46989,other
+"Account Executive, Beneficial Deployments - India",anthropic,1,other,other,1.23062,other
+Technical Product Manager,globalhealthcareexchangeinc,1,other,other,1.15637,other
+Senior Product Manager,dozee,4,other,other,1.45282,other
+Principal Product Manager,deliveroo,5,other,other,0.73793,other
+G&A recruiter,purestorage,3,other,other,2.0029,other
+Contractual || Senior Recruiter,instawork,1,other,other,1.52076,other
+"Founding Technical Recruiter, India",arianetworksinc,4,other,other,1.29135,other
+Product Manager - Quantitative Analytics,arcesiumllc,3,other,other,1.23109,other
+Senior Product Manager - Data & Analytics Platform,meesho,5,other,pipelines,0.12323,other
+Sales Account Executive (Bangalore),fusionworldwide,4,other,other,1.4128,other
+Senior Product Manager (Platform & AI),wrike,3,other,other,0.70037,other
+Senior Technical Recruiter (Contractor),legion,2,other,other,1.31354,other
+"Recruiter, Bangalore",officehours,5,other,other,1.00622,other
+Account Executive,wayground,5,other,other,1.67719,other
+Product Management - UPI Product | Experience : 3- 6 Years,paytm,5,other,other,0.70652,other
+Finance Systems Administrator,teads1,2,other,enterprise,0.04674,other
+RCM Quality Assurance Specialist,amperos,4,other,other,0.94217,other
+EDD Quality Assurance (QA) Analyst II,bluevineindia,3,other,analytics,0.00636,testing
+Design Quality Engineer (QARA),dozee,4,other,other,0.10333,other
+Cybersecurity Sales Specialist - India,anthropic,1,other,security,0.73608,security
+Business Development Executive - Recruitment Specialist,weekdayworks,2,other,other,0.75529,other
+Associate Technical Account Manager,sprinto,1,other,other,0.86174,other
+Business Development Manager,aeratechnology,2,other,enterprise,0.14927,other

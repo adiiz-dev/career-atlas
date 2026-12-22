@@ -1,0 +1,46 @@
+CAREER ATLAS  |  IT job search and machine learning
+===============================================
+
+1. Clone this project or extract the source ZIP.
+2. Install Node.js 24 or later from https://nodejs.org/.
+3. Open a terminal in the project folder, then run
+
+       npm ci
+       npm run build
+       npm start
+
+   After building, Windows users can also launch with Run-Windows.bat.
+
+4. Keep the terminal open. In Chrome, Edge or Firefox, open
+
+       http://127.0.0.1:4321
+
+5. Create a username and a unique password. This account lives on your computer.
+   A profile is optional. Discover remembers your own last applied search.
+6. Open IT matches, choose Practice and try the example below.
+   Open Discover, enter a job or location and choose Filters. Apply filters
+   or Search jobs to save them. Today shows only jobs dated today in India.
+   In Insights, use Sample data to practise or Import CSV for your listings.
+7. Use the initials menu to sign out. Press Ctrl+C in the terminal to stop.
+
+After the build, you can explore without Python, a paid account or an API key.
+For offline use, run node start.mjs --offline instead. Job feeds and sending
+are disabled in offline mode.
+
+TRY IT MATCHES
+Enter Java, Spring Boot, Redis, SQL, Git and REST APIs as separate skills.
+Set Backend Engineer as the target role and enter 2 years.
+Like one practice job and pass on another to train your personal ranking.
+Preview Android under What to learn next. Check the interview case.
+Open Model results to try the classifier and view the benchmarks.
+For real jobs, clear the example and choose My search or My CSV.
+
+Read README.md for the complete guide. For the data science experiment,
+open science/IT-Recommender.ipynb in VS Code or Jupyter. Results are included.
+The other notebook, science/Anomaly-Detection.ipynb, covers anomaly detection.
+Do not open dist/web/index.html by double-clicking. The local server is required.
+
+NEW IN ATS COACH
+Select a job, upload a resume and open Skill gaps. Review the skills and
+choose Build learning plan. The ATS checklist is below the main score.
+Optional local AI is explained in README.md. All core checks work without it.

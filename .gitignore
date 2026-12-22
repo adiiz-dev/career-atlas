@@ -1,0 +1,32 @@
+# Generated outputs and dependencies
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+trial-model/
+
+# Private accounts, local data and provider credentials
+.env*
+.dev.vars*
+*.pem
+*.key
+*.sqlite*
+*.db*
+.career-atlas/
+.wrangler/
+.openai/
+private/
+uploads/
+*.docx
+*.pdf
+*.zip
+my_jobs.csv
+my_results.csv
+Career-Atlas-*.csv
+Career-Atlas-*.json

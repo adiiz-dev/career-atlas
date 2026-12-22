@@ -1,0 +1,114 @@
+{
+  "0": {
+    "precision": 0.9777777777777777,
+    "recall": 1.0,
+    "f1-score": 0.9887640449438202,
+    "support": 132.0
+  },
+  "1": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1-score": 0.8571428571428571,
+    "support": 12.0
+  },
+  "accuracy": 0.9791666666666666,
+  "macro avg": {
+    "precision": 0.9888888888888889,
+    "recall": 0.875,
+    "f1-score": 0.9229534510433386,
+    "support": 144.0
+  },
+  "weighted avg": {
+    "precision": 0.9796296296296296,
+    "recall": 0.9791666666666666,
+    "f1-score": 0.9777956126270733,
+    "support": 144.0
+  },
+  "matrix_tn_fp_fn_tp": [
+    132,
+    0,
+    3,
+    9
+  ],
+  "cutoff": 0.5965586093734448,
+  "training_rows": 1200,
+  "calibration_rows": 400,
+  "reference_retrieval": {
+    "queries": [
+      {
+        "role": "Data Analyst",
+        "query": "SQL Excel Tableau Python",
+        "precision_at_5": 0.8,
+        "rr": 1.0
+      },
+      {
+        "role": "Software Engineer",
+        "query": "Java React TypeScript Git",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "HR Executive",
+        "query": "Recruitment Onboarding Excel Payroll",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Sales Executive",
+        "query": "Sales Lead generation Salesforce CRM",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Finance Associate",
+        "query": "Tally GST Financial reporting Accounting",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "UX Designer",
+        "query": "Figma UX design User research Prototyping",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Marketing Specialist",
+        "query": "SEO Content writing Copywriting Social media",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Operations Coordinator",
+        "query": "Procurement Supply chain Vendor management Inventory management",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Support Associate",
+        "query": "Customer support ServiceNow ITIL Incident management",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Civil Engineer",
+        "query": "AutoCAD Revit Project management Quality assurance",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Data Engineer",
+        "query": "SQL Airflow dbt Python",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      },
+      {
+        "role": "Teacher",
+        "query": "Lesson planning Classroom management Curriculum design Assessment",
+        "precision_at_5": 1.0,
+        "rr": 1.0
+      }
+    ],
+    "mean_precision_at_5": 0.9833333333333334,
+    "mrr": 1.0
+  }
+}

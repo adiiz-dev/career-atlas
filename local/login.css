@@ -1,0 +1,13 @@
+.signin{min-height:100vh;background:#fff8f1 url(/flight.svg) left bottom/68% auto no-repeat;padding:38px 0 140px}
+.signin .wordmark{display:flex;align-items:center}
+.signin main{display:grid;grid-template-columns:1.2fr 1fr;gap:8%;align-items:center;max-width:1050px;margin:7vh auto 0}
+.signin section h1{font-size:clamp(2.6rem,5.5vw,4.2rem);line-height:1.04;letter-spacing:-.064em}
+.signin section p{font-size:1.13rem;max-width:460px;margin:22px 0 28px}
+.signin section div{display:flex;align-items:center;gap:12px;font-weight:550;margin:15px 0}
+.signin section svg{color:var(--coral)}
+.signin .form{padding:34px;box-shadow:0 12px 70px #85330d0d}
+.signin .form h2{font-size:1.55rem}
+.signin .form button{min-height:42px}
+.signin small svg{vertical-align:middle;width:16px;height:16px}
+.signin [role=alert]{color:#9c3617}
+@media(max-width:760px){.signin{padding:20px 0 95px;background-size:100% auto}.signin main{display:flex;flex-direction:column;align-items:stretch;gap:22px;margin-top:28px}.signin section div{display:none}.signin .form{padding:22px}.signin section p{margin-bottom:0;font-size:1rem}}
